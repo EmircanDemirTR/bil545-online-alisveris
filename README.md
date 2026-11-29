@@ -60,7 +60,7 @@ Aktarım için seçilen karar eşiği **0,2314**. Eşiği geliştirme tahminleri
 
 ## Katkı ve yapay zekâ beyanı
 
-Konuyu ve veriyi ben seçtim. Sunumda sızıntı deneyini, AP seçimini ve Bölüm 2.3–2.4 sonuçlarını anlatmayı planlıyorum. Kod, deneylerin çalıştırılması ve yazıların düzenlenmesinde OpenAI Codex'ten yardım aldım.
+Konuyu ve veriyi ben seçtim. Sunumda 1.5'teki sızıntı deneyini ve 2.1–2.5 arasındaki tüm başlıkları anlatmayı planlıyorum. Kod, deneylerin çalıştırılması ve yazıların düzenlenmesinde OpenAI Codex'ten yardım aldım.
 
 ## Kaynaklar
 
