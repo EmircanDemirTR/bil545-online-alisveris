@@ -2,6 +2,8 @@
 
 BIL545 · Proje 1 · Üsküdar Üniversitesi · 2026–2027 Güz
 
+**[Sunum Linki · Videoyu izle](https://drive.google.com/file/d/1zAPelwQw08Z-EHJCs-KCqld-diXw6Mx4/view?usp=sharing)**
+
 ## Grup
 
 | Grup | Öğrenci | Öğrenci no | İletişim |
