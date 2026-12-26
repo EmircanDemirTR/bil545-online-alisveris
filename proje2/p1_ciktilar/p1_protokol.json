@@ -1,0 +1,69 @@
+{
+  "model": "Rastgele orman",
+  "model_ayarlari": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 5,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 100,
+    "n_jobs": 2,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "seed": 42,
+  "ana_olcut": "average_precision",
+  "karar_esigi": 0.23144948061036075,
+  "esik_kurali": "predict_proba[:, 1] >= karar_esigi",
+  "esik_secimi": {
+    "olcut": "f1",
+    "veri": "gelistirme",
+    "kat": 5,
+    "tekrar": 1
+  },
+  "gelistirme": {
+    "kat": 5,
+    "tekrar": 5,
+    "test_orani": 0.2
+  },
+  "agac_ic_kat": 5,
+  "ozellikler": [
+    "Administrative",
+    "Informational",
+    "ProductRelated",
+    "Administrative_Duration",
+    "Informational_Duration",
+    "ProductRelated_Duration",
+    "SpecialDay",
+    "BounceRates",
+    "ExitRates",
+    "Month",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "VisitorType",
+    "Weekend"
+  ],
+  "hedef": "Revenue",
+  "girdi_sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "python": "3.13.18",
+  "surumler": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.7.0"
+  }
+}
