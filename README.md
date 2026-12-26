@@ -79,14 +79,14 @@ Aktarım için seçilen karar eşiği **0,2314**. Eşiği geliştirme tahminleri
 **Bölüm bulguları**
 
 - **Kümeleme.** Dört küme alt örneklerde çok kararlı (0,998 ± 0,001) ama büyük ölçüde hangi sayfa türünün hiç görülmediğini kodluyor. Sayfa türleri arasındaki ilişkiyi bozduğum veride de kararlılık 0,996 ± 0,002. Doğal müşteri tipleri olduklarını söyleyemiyorum.
-- **Aykırı gözlem.** Isolation Forest ile LOF (*k* = 20) ilk 20'de hiç kesişmedi. En aykırı %1'i eğitimden çıkarınca AP farkı +0,0013 ± 0,0077, rastgele %1'i çıkarınca +0,0028 ± 0,0064.
+- **Aykırı gözlem.** Isolation Forest ile LOF (*k* = 20) ilk 20'de hiç kesişmedi. Isolation Forest'a göre en aykırı %1'i eğitimden çıkarınca AP farkı +0,0013 ± 0,0077, rastgele %1'i çıkarınca +0,0028 ± 0,0064.
 - **Alt gruplar.** TPR yeni ziyaretçilerde 0,787 ± 0,020, geri dönenlerde 0,539 ± 0,026. İki grupta yanlış alarm eşitlenince bu üstünlük kayboluyor. Model en çok yazda zayıf (TPR 0,380 ± 0,027). Bölgeler arasında anlamlı fark bulamadım.
 
 **Sınırlılıklar**
 
 - Kullanıcı kimliği ve tam tarih yok. Kullanıcıya ya da zamana göre bölme yapılamadı.
 - Veri tek mağazanın bir yılından, ocak ve nisan eksik.
-- Öznitelikler oturum bittikten sonraki özetler. Model oturum sürerken tahmin için uygun değil.
+- Sayfa sayıları ve süreler oturum bittikten sonraki toplamlar. Modelin oturum sürerken nasıl çalışacağını ölçemedim.
 
 ## Katkı beyanı
 
